@@ -1,4 +1,5 @@
 import { useState } from "react";
+import MovieList from "./movielist.jsx";
 import "./App.css";
 
 function App() {
@@ -54,6 +55,8 @@ function App() {
           </li>
         ))}
       </ul>
+
+      <MovieList />
     </div>
   );
 }
